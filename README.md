@@ -14,8 +14,8 @@ just as it left Psion behind.
 |---|---|---|---|
 | `OS_QUARTZ_GUI.IMG` | Series 7 / netBook | The full pen GUI: Application Launcher and the application suite | 8,151,296 bytes |
 | `OS_QUARTZ_ESHELL.IMG` | Series 7 / netBook | Kernel, file server and the text shell (ESHELL) only | 925,952 bytes |
-| *(to be added after retest)* | Series 5mx Pro | Quartz GUI, as far as the 5mx Pro could take it | 3,764,224 bytes |
-| *(to be added after retest)* | Series 5mx Pro | ER6 kernel and the text shell (ESHELL) only | 851,968 bytes |
+| `5MXPRO_QUARTZ_GUI.BIN` | Series 5mx Pro | Quartz GUI, as far as the 5mx Pro could take it | 3,764,224 bytes |
+| `5MXPRO_ER6_ESHELL.BIN` | Series 5mx Pro | ER6 kernel and the text shell (ESHELL) only | 851,968 bytes |
 
 Checksums are in `SHA256SUMS`.
 
@@ -27,8 +27,9 @@ Checksums are in `SHA256SUMS`.
   Treat it as a release candidate.
 - **netBook eShell image:** built from exactly the same kernel and drivers. Booted on an emulator; not yet on
   the real machine, for the same reason.
-- **5mx Pro images:** these ran on my 5mx Pro earlier in the project and are being retested before they are
-  added here.
+- **5mx Pro images:** an early stage of the project, kept for interest. Both were built in the summer and
+  booted again on a real 5mx Pro before being added here (the eShell to its prompt, the GUI to the Launcher).
+  They have not had the time or care of the netBook images, and no more work is planned on them.
 
 ### Running the netBook images
 
@@ -38,6 +39,27 @@ Checksums are in `SHA256SUMS`.
 
 Nothing is written to the machine. To go back, put a stock `OS.IMG` on the card.
 Every boot is a cold start: the internal drive C: starts empty each time.
+
+### Running the 5mx Pro images
+
+The file name is different on this machine. Only the Series 5mx **Pro** can do this: it is the model that
+loads its operating system from a card.
+
+1. Copy one image to the root of a CompactFlash card and name it `SYS$ROM.BIN` (the netBook wants `OS.IMG`).
+2. Start the machine from cold with the card fitted.
+
+The 5mx Pro's loader is fussy about cards. If it says "Problem mit der CompactFlash-Card", the card itself is
+being refused, whatever is on it: use the card your stock image came on, and keep a copy of that stock
+`SYS$ROM.BIN` so you can put it back.
+
+The GUI image has the Application Launcher, Calculator, the Control Panel with the on-screen keyboard, and a
+small test application. It works, slowly.
+
+![Quartz splash screen on the Series 5mx Pro](images/5mxpro-quartz-splash.png)
+
+![The Quartz Application Launcher on the Series 5mx Pro](images/5mxpro-quartz-launcher.png)
+
+*Quartz on the Series 5mx Pro, captured in Joe Haines's emulator.*
 
 ## What is in the netBook GUI image
 
