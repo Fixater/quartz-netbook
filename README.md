@@ -188,12 +188,22 @@ people to load.
   netBook, they had one. And right as I was about to release these images, I dropped my beloved Series 7. I
   never worked on those units myself, so it is going back to them for repair. Cheers!
 - **The people I worked with at Psion.** I came to London aged 19 in July 1995 to work as a service engineer
-  at the workshop in Greenford. It was an exciting time to be in this business. You could go to the
-  Warrington Hotel pub in Maida Vale and meet the senior team at the bar. They were approachable people, like
-  a sort of family. Things are not like that any more, and I still miss it. That is probably why I went and
-  did this crazy thing: I felt I still owed something, despite the pay being bloody awful even for the time.
-  When it all ended for me and many of my colleagues at the end of 2004, we were devastated. What on earth
-  was I going to do now?
+  at the workshop on Bristol Road, Greenford, and later around the corner at Derby Road. Back then the current
+  Series 3a 2Mb was around £400 and my monthly wage was about £520, give or take for tax and NI, to give you
+  an idea.
+
+  When Derby Road closed at the end of 2001 I was out of work for about a month, and got taken on as a temp
+  in early 2002 to work in a newly formed Technical Support department operating out of Park Crescent,
+  Regent's Park, as the company was continuing to scale down its operations. I was re-employed as a perm, and
+  then what remained of Technical Support, Customer Services and Psion Software shifted back to Frampton
+  Street. I remained with Technical Support until December 2004, having also worked on testing the ill-fated
+  netBook LX product. Some of my colleagues carried on a few months more, but that project and any others in
+  flight were scrapped and they all had to find other work.
+
+  You could go to the Warrington Hotel pub in Maida Vale and perhaps meet the senior team at the bar. They
+  were all approachable people, or maybe I was just off my nut on lager and insisted on talking to them
+  anyway! Things are not like that any more, and I still miss it even today. I think that is why I needed to
+  get this project out of my system and make some sort of contribution. So here it is...
 
 ## What next?
 
