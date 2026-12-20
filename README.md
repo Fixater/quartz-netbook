@@ -40,6 +40,10 @@ Checksums are in `SHA256SUMS`.
 Nothing is written to the machine. To go back, put a stock `OS.IMG` on the card.
 Every boot is a cold start: the internal drive C: starts empty each time.
 
+![The ER6 text shell on the netBook](images/netbook-eshell.png)
+
+*The eShell image on the netBook, captured in Joe Haines's emulator.*
+
 ### Running the 5mx Pro images
 
 The file name is different on this machine. Only the Series 5mx **Pro** can do this: it is the model that
@@ -55,11 +59,13 @@ being refused, whatever is on it: use the card your stock image came on, and kee
 The GUI image has the Application Launcher, Calculator, the Control Panel with the on-screen keyboard, and a
 small test application. It works, slowly.
 
+![The ER6 text shell on the Series 5mx Pro](images/5mxpro-eshell.png)
+
 ![Quartz splash screen on the Series 5mx Pro](images/5mxpro-quartz-splash.png)
 
 ![The Quartz Application Launcher on the Series 5mx Pro](images/5mxpro-quartz-launcher.png)
 
-*Quartz on the Series 5mx Pro, captured in Joe Haines's emulator.*
+*The eShell and Quartz GUI images on the Series 5mx Pro, captured in Joe Haines's emulator.*
 
 ## What is in the netBook GUI image
 
